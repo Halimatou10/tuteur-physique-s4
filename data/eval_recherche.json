@@ -1,0 +1,19 @@
+[
+  {"question": "What is the thin lens formula?", "page_min": 25, "page_max": 28},
+  {"question": "What is the lens formula relating object distance, image distance and focal length?", "page_min": 25, "page_max": 28},
+  {"question": "How do I calculate the image distance of a convex lens?", "page_min": 25, "page_max": 28},
+  {"question": "State Kirchhoff's current law.", "page_min": 221, "page_max": 232},
+  {"question": "State the junction rule for electric circuits.", "page_min": 221, "page_max": 232},
+  {"question": "How do I solve a circuit using Kirchhoff's rules?", "page_min": 221, "page_max": 232},
+  {"question": "What is centripetal force?", "page_min": 277, "page_max": 278},
+  {"question": "What is the formula for centripetal force?", "page_min": 277, "page_max": 278},
+  {"question": "Explain the first law of thermodynamics.", "page_min": 341, "page_max": 343},
+  {"question": "State the first law of thermodynamics in terms of heat and work.", "page_min": 341, "page_max": 343},
+  {"question": "What is the work-energy theorem?", "page_min": 150, "page_max": 151},
+  {"question": "State the work-kinetic energy theorem.", "page_min": 150, "page_max": 151},
+  {"question": "What are Kepler's laws?", "page_min": 392, "page_max": 394},
+  {"question": "Who is the president of France?", "attendu": "refus"},
+  {"question": "How does photosynthesis work?", "attendu": "refus"},
+  {"question": "Explain quantum entanglement.", "attendu": "refus"},
+  {"question": "What is the capital of Rwanda?", "attendu": "refus"}
+]
