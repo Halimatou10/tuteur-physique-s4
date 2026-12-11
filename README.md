@@ -6,7 +6,7 @@ Projet réalisé dans le cadre du test technique du fellowship « AI for educati
 
 ## Liens
 
-- Démonstration vidéo : [LIEN VIDÉO]
+- Démonstration vidéo : https://drive.google.com/file/d/1j52AWsD_eCFRaxuf_huX3d6I4p8z-DrF/view?usp=sharing
 - Profil Hugging Face : https://huggingface.co/Halimatou10
 
 ## Statut
@@ -49,7 +49,7 @@ Le manuel a été versionné par erreur dans les premiers commits du dépôt de 
 
 Copie `.env.example` en `.env`, puis renseigne :
 
-- `LLM_API_KEY` : clé du fournisseur LLM (OpenRouter). Ne la mets jamais dans le dépôt.
+- `LLM_API_KEY` : clé du fournisseur LLM (OpenRouter).
 - `LLM_MODEL` et `LLM_BASE_URL` : modèle et adresse du fournisseur (voir `.env.example`).
 - `SEUIL_SIMILARITE` : score d'embeddings minimal (valeur par défaut `0.60`). En dessous, la question est refusée. La valeur `0.50` a été retenue pendant les tests.
 - `TUTEUR_DEBUG` : `1` affiche le diagnostic de recherche, `0` pour l'utilisation normale.
