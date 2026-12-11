@@ -7,7 +7,7 @@ Projet réalisé dans le cadre du test technique du fellowship « AI for educati
 ## Liens
 
 - Démonstration vidéo : https://drive.google.com/file/d/1j52AWsD_eCFRaxuf_huX3d6I4p8z-DrF/view?usp=sharing
-- Profil Hugging Face : https://huggingface.co/Halimatou10
+- Profil Hugging Face : https://huggingface.co/Halimatou20
 
 ## Statut
 
